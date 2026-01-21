@@ -9,7 +9,7 @@ I personally **worked on the entire prototype**, designing and implementing all 
 ## 🔗 Live Demo
 
 Check out the live version of the website here:  
-[Demo SIH Live](https://tripcoded.github.io/demo_sih/)
+[Demo Live](https://track-my-bus-teal.vercel.app/)
 
 ---
 
@@ -79,9 +79,9 @@ The project uses modern and reliable technologies:
 - **JavaScript** – Interactive features and dynamic behavior
 
 Tools & Platforms:
-Git & GitHub
-VS Code
-REST APIs
+-Git & GitHub
+-VS Code
+-REST APIs
 
 ---
 
@@ -104,18 +104,18 @@ This modular structure allows easy future integration with:
 
 ---
 
-##⚙ Installation & Setup
-Prerequisites
+## ⚙ Installation & Setup
+-Prerequisites
 1.Any modern web browser (Chrome, Edge, Firefox)
 2.Git (optional)
 
 Steps:
-1.Clone the repository:git clone https://github.com/tripcoded/demo_sih.git
-2.Navigate to the project folder:cd demo_sih
-3.Open index.html in your browser:
-Double-click the file
+-1.Clone the repository:git clone https://github.com/tripcoded/demo_sih.git
+-2.Navigate to the project folder:cd demo_sih
+-3.Open index.html in your browser:
+-Double-click the file
 OR
-Use Live Server extension in VS Code
+-Use Live Server extension in VS Code
 
 ---
 
@@ -123,7 +123,7 @@ Use Live Server extension in VS Code
 
 -Open the application in a browser
 
-2-View bus-related information displayed on the UI
+-View bus-related information displayed on the UI
 
 -Observe alerts or notifications triggered via audio
 
